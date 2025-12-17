@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FinTrust Financial Services | Smart Wealth for a Confident Future</title>
+    <meta
+      name="description"
+      content="FinTrust Financial Services helps you plan, invest, and grow your wealth with data-driven insights and human-centered advice."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: "#eff6ff",
+                100: "#dbeafe",
+                200: "#bfdbfe",
+                300: "#93c5fd",
+                400: "#60a5fa",
+                500: "#2563eb",
+                600: "#1d4ed8",
+                700: "#1e40af",
+                800: "#1e3a8a",
+                900: "#172554",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+      }
+      .glass {
+        background: rgba(15, 23, 42, 0.7);
+        backdrop-filter: blur(18px);
+      }
+      .fade-up {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity 0.7s ease, transform 0.7s ease;
+      }
+      .fade-up.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-slate-50">
+    <!-- NAVBAR -->
+    <header
+      class="fixed inset-x-0 top-0 z-50 border-b border-slate-800/60 bg-slate-950/75 backdrop-blur-xl"
+    >
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 lg:px-8">
+        <a href="index.html" class="flex items-center gap-2">
+          <div
+            class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-tr from-emerald-400 to-brand-500 shadow-lg shadow-emerald-500/30"
+          >
+            <span class="text-lg font-extrabold text-slate-950">F</span>
+          </div>
+          <div class="leading-tight">
+            <p class="text-sm font-semibold tracking-wide">FinTrust</p>
+            <p class="text-xs text-slate-400">Financial Services</p>
+          </div>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden items-center gap-6 text-sm font-medium text-slate-200 lg:flex">
+          <a href="index.html" class="text-emerald-400">Home</a>
+          <div class="group relative">
+            <button
+              class="flex items-center gap-1 hover:text-emerald-300 transition-colors"
+            >
+              Services
+              <svg
+                class="h-4 w-4 transition-transform group-hover:-rotate-180"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M19.5 8.25l-7.5 7.5-7.5-7.5"
+                />
+              </svg>
+            </button>
+            <!-- Mega menu -->
+            <div
+              class="invisible absolute left-1/2 top-full z-40 mt-4 w-[540px] -translate-x-1/2 scale-95 transform rounded-2xl border border-slate-800 bg-slate-900/95 p-4 opacity-0 shadow-2xl shadow-emerald-500/10 ring-1 ring-slate-800/60 transition-all duration-200 group-hover:visible group-hover:scale-100 group-hover:opacity-100"
+            >
+              <div class="grid grid-cols-2 gap-3 text-sm">
+                <a
+                  href="services-retail.html"
+                  class="rounded-xl p-3 hover:bg-slate-800/80"
+                >
+                  <p class="font-semibold text-emerald-300">
+                    Retail Wealth Management
+                  </p>
+                  <p class="mt-1 text-xs text-slate-400">
+                    Personalized portfolios, goal-based planning and disciplined
+                    investing.
+                  </p>
+                </a>
+                <a
+                  href="services-corporate.html"
+                  class="rounded-xl p-3 hover:bg-slate-800/80"
+                >
+                  <p class="font-semibold text-emerald-300">
+                    Corporate Advisory
+                  </p>
+                  <p class="mt-1 text-xs text-slate-400">
+                    Treasury, risk and capital-raising solutions for businesses.
+                  </p>
+                </a>
+                <a
+                  href="services-digital.html"
+                  class="rounded-xl p-3 hover:bg-slate-800/80"
+                >
+                  <p class="font-semibold text-emerald-300">
+                    Digital Investment Platform
+                  </p>
+                  <p class="mt-1 text-xs text-slate-400">
+                    24x7 portfolio access, instant analytics and smart alerts.
+                  </p>
+                </a>
+                <a
+                  href="services-insurance.html"
+                  class="rounded-xl p-3 hover:bg-slate-800/80"
+                >
+                  <p class="font-semibold text-emerald-300">
+                    Protection & Insurance
+                  </p>
+                  <p class="mt-1 text-xs text-slate-400">
+                    Life, health and business protection, integrated with
+                    planning.
+                  </p>
+                </a>
+              </div>
+            </div>
+          </div>
+          <a href="insights.html" class="hover:text-emerald-300">Market Insights</a>
+          <a href="pricing.html" class="hover:text-emerald-300">Pricing</a>
+          <a href="resources.html" class="hover:text-emerald-300">Resources</a>
+          <a href="about.html" class="hover:text-emerald-300">About</a>
+        </nav>
+
+        <div class="hidden items-center gap-3 lg:flex">
+          <a
+            href="contact.html"
+            class="text-sm font-medium text-slate-200 hover:text-emerald-300"
+            >Contact</a
+          >
+          <a
+            href="login.html"
+            class="rounded-full border border-emerald-500/70 bg-emerald-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-emerald-300 shadow-sm shadow-emerald-500/40 hover:bg-emerald-500/20"
+          >
+            Client Login
+          </a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button
+          id="mobileMenuButton"
+          class="inline-flex items-center justify-center rounded-lg border border-slate-700/80 bg-slate-900/70 p-2 text-slate-200 lg:hidden"
+          aria-label="Open main menu"
+        >
+          <svg
+            id="iconMenu"
+            class="h-5 w-5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+          <svg
+            id="iconClose"
+            class="hidden h-5 w-5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile nav -->
+      <nav
+        id="mobileMenu"
+        class="glass border-t border-slate-800/90 px-4 pb-6 pt-2 text-sm text-slate-100 shadow-xl shadow-black/60 lg:hidden hidden"
+      >
+        <a href="index.html" class="block rounded-lg px-2 py-2 text-emerald-400"
+          >Home</a
+        >
+        <details class="mt-1 rounded-lg px-2 py-1 hover:bg-slate-900/70">
+          <summary class="cursor-pointer py-1 text-sm font-medium">
+            Services
+          </summary>
+          <div class="mt-1 space-y-1 pl-1 text-xs text-slate-200">
+            <a
+              href="services-retail.html"
+              class="block rounded-md px-2 py-1 hover:bg-slate-900"
+              >Retail Wealth Management</a
+            >
+            <a
+              href="services-corporate.html"
+              class="block rounded-md px-2 py-1 hover:bg-slate-900"
+              >Corporate Advisory</a
+            >
+            <a
+              href="services-digital.html"
+              class="block rounded-md px-2 py-1 hover:bg-slate-900"
+              >Digital Investment Platform</a
+            >
+            <a
+              href="services-insurance.html"
+              class="block rounded-md px-2 py-1 hover:bg-slate-900"
+              >Protection & Insurance</a
+            >
+          </div>
+        </details>
+        <a
+          href="insights.html"
+          class="mt-1 block rounded-lg px-2 py-2 hover:bg-slate-900/70"
+          >Market Insights</a
+        >
+        <a
+          href="pricing.html"
+          class="mt-1 block rounded-lg px-2 py-2 hover:bg-slate-900/70"
+          >Pricing</a
+        >
+        <a
+          href="resources.html"
+          class="mt-1 block rounded-lg px-2 py-2 hover:bg-slate-900/70"
+          >Resources</a
+        >
+        <a
+          href="about.html"
+          class="mt-1 block rounded-lg px-2 py-2 hover:bg-slate-900/70"
+          >About</a
+        >
+        <a
+          href="contact.html"
+          class="mt-3 inline-flex w-full items-center justify-center rounded-full border border-emerald-500/70 bg-emerald-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-emerald-300 shadow-sm shadow-emerald-500/40 hover:bg-emerald-500/20"
+        >
+          Contact &amp; Appointment
+        </a>
+      </nav>
+    </header>
+
+    <main class="pt-24">
+      <!-- HERO -->
+      <section
+        class="relative overflow-hidden border-b border-slate-800 bg-gradient-to-b from-slate-950 via-slate-950 to-slate-900"
+      >
+        <div
+          class="pointer-events-none absolute -left-32 top-10 h-64 w-64 rounded-full bg-emerald-500/10 blur-3xl"
+        ></div>
+        <div
+          class="pointer-events-none absolute -right-40 -top-10 h-64 w-64 rounded-full bg-brand-500/10 blur-3xl"
+        ></div>
+
+        <div class="mx-auto flex max-w-7xl flex-col gap-10 px-4 py-16 lg:flex-row lg:items-center lg:px-8 lg:py-24">
+          <div class="relative z-10 basis-1/2 space-y-6 fade-up">
+            <p
+              class="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-slate-900/80 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300"
+            >
+              Trusted by growth-focused investors
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+            </p>
+            <h1
+              class="text-balance text-4xl font-semibold tracking-tight text-slate-50 sm:text-5xl lg:text-6xl"
+            >
+              Build wealth with
+              <span class="bg-gradient-to-r from-emerald-400 to-brand-400 bg-clip-text text-transparent"
+                >clarity &amp; confidence.</span
+              >
+            </h1>
+            <p class="max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
+              FinTrust Financial Services combines human expertise with smart
+              analytics to help you plan, invest and protect your money. From
+              first salary to retirement, we guide every financial decision with
+              data, discipline and care.
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <a
+                href="contact.html"
+                class="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-emerald-500 to-brand-500 px-6 py-2.5 text-sm font-semibold text-slate-950 shadow-lg shadow-emerald-500/40 hover:shadow-brand-400/40"
+              >
+                Book a 30-min strategy call
+                <svg
+                  class="ml-1.5 h-4 w-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M17.25 6.75L6.75 17.25M9 6.75h8.25V15"
+                  />
+                </svg>
+              </a>
+              <a
+                href="insights.html"
+                class="inline-flex items-center text-sm font-medium text-slate-200 hover:text-emerald-300"
+              >
+                Explore market insights
+              </a>
+            </div>
+            <dl class="mt-4 grid grid-cols-3 gap-4 text-xs sm:text-sm">
+              <div>
+                <dt class="text-slate-400">Assets advised</dt>
+                <dd class="mt-1 font-semibold text-emerald-300">
+                  $800M+
+                </dd>
+              </div>
+              <div>
+                <dt class="text-slate-400">Client retention</dt>
+                <dd class="mt-1 font-semibold text-emerald-300">
+                  96%
+                </dd>
+              </div>
+              <div>
+                <dt class="text-slate-400">Average relationship</dt>
+                <dd class="mt-1 font-semibold text-emerald-300">
+                  7.4 years
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Hero right: animated card + chart -->
+          <div class="relative z-10 basis-1/2 fade-up">
+            <div
+              class="relative mx-auto max-w-md rounded-3xl border border-slate-800 bg-gradient-to-b from-slate-900/90 to-slate-950/90 p-5 shadow-2xl shadow-emerald-500/20"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wide text-slate-400">
+                    Net worth projection
+                  </p>
+                  <p class="mt-1 text-lg font-semibold text-slate-50">
+                    ₹3.2 Cr
+                    <span class="text-xs font-normal text-slate-400">
+                      by 2035
+                    </span>
+                  </p>
+                </div>
+                <div
+                  class="rounded-full bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300"
+                >
+                  +12.4% CAGR
+                </div>
+              </div>
+
+              <!-- Simple SVG area chart -->
+              <div class="mt-4 rounded-2xl bg-slate-950/80 p-3">
+                <svg
+                  viewBox="0 0 260 120"
+                  class="h-32 w-full"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.6" />
+                      <stop offset="100%" stop-color="#22c55e" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                  <polyline
+                    fill="url(#grad)"
+                    stroke="none"
+                    points="0,110 0,90 40,86 80,82 120,70 160,52 200,40 240,28 260,24 260,110"
+                  ></polyline>
+                  <polyline
+                    fill="none"
+                    stroke="#4ade80"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    points="0,90 40,86 80,82 120,70 160,52 200,40 240,28 260,24"
+                  ></polyline>
+                  <g fill="#4ade80">
+                    <circle cx="120" cy="70" r="3" />
+                    <circle cx="200" cy="40" r="3" />
+                    <circle cx="260" cy="24" r="3" />
+                  </g>
+                </svg>
+                <div class="mt-1 flex items-center justify-between text-[11px] text-slate-400">
+                  <span>Today</span>
+                  <span>2028</span>
+                  <span>2035</span>
+                </div>
+              </div>
+
+              <div class="mt-4 grid grid-cols-2 gap-3 text-xs">
+                <div class="rounded-xl bg-slate-900/90 p-3">
+                  <p class="text-slate-400">Risk score</p>
+                  <p class="mt-1 text-sm font-semibold text-slate-50">
+                    Balanced (5/10)
+                  </p>
+                  <div class="mt-2 h-1.5 w-full rounded-full bg-slate-800">
+                    <div
+                      class="h-1.5 w-3/5 rounded-full bg-gradient-to-r from-emerald-400 to-brand-400"
+                    ></div>
+                  </div>
+                </div>
+                <div class="rounded-xl bg-slate-900/90 p-3">
+                  <p class="text-slate-400">Goal confidence</p>
+                  <p class="mt-1 text-sm font-semibold text-emerald-300">
+                    88%
+                  </p>
+                  <p class="mt-1 text-[11px] text-slate-400">
+                    Based on cash flows, savings rate and market assumptions.
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-4 flex items-center justify-between border-t border-slate-800 pt-3">
+                <div class="flex items-center gap-2">
+                  <div class="h-7 w-7 rounded-full bg-gradient-to-tr from-emerald-400 to-brand-400"></div>
+                  <div class="text-[11px] leading-tight">
+                    <p class="font-semibold text-slate-100">
+                      Guided by SEBI-registered advisors
+                    </p>
+                    <p class="text-slate-500">
+                      No hidden commissions. No lock-ins.
+                    </p>
+                  </div>
+                </div>
+                <a
+                  href="pricing.html"
+                  class="text-[11px] font-semibold text-emerald-300 hover:text-emerald-200"
+                  >View fee-only plans →</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST STRIP -->
+      <section class="border-b border-slate-800 bg-slate-950">
+        <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-5 text-xs text-slate-400 lg:px-8">
+          <p class="flex items-center gap-2">
+            <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+            SEBI-registered, ISO 27001 compliant, audited annually
+          </p>
+          <div class="flex flex-wrap items-center gap-3 opacity-80">
+            <span>Partnered with</span>
+            <span class="rounded-full bg-slate-900/80 px-3 py-1 text-[11px]"
+              >NSE</span
+            >
+            <span class="rounded-full bg-slate-900/80 px-3 py-1 text-[11px]"
+              >BSE</span
+            >
+            <span class="rounded-full bg-slate-900/80 px-3 py-1 text-[11px]"
+              >Leading AMCs &amp; Insurers</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- WHO WE HELP -->
+      <section class="border-b border-slate-800 bg-slate-950/90">
+        <div class="mx-auto max-w-7xl px-4 py-14 lg:px-8">
+          <div class="grid gap-10 lg:grid-cols-[1.2fr,1fr] lg:items-start">
+            <div class="space-y-4 fade-up">
+              <p
+                class="inline-flex rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.25em] text-slate-400"
+              >
+                Who we help
+              </p>
+              <h2 class="text-2xl font-semibold text-slate-50 sm:text-3xl">
+                From first paycheck to multi-crore portfolios.
+              </h2>
+              <p class="max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
+                Your life goals are not one-size-fits-all. We design strategies
+                that respect where you are and where you’re going&mdash;whether
+                you are just starting to invest, scaling a business, planning
+                for your children’s education, or engineering a dignified
+                retirement.
+              </p>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div class="rounded-2xl border border-slate-800 bg-slate-950/70 p-4">
+                  <p class="text-xs font-semibold text-emerald-300">
+                    Emerging Professionals
+                  </p>
+                  <p class="mt-2 text-xs text-slate-300">
+                    Build your first ₹10L–₹50L corpus the right way. Automate
+                    savings, avoid debt traps and get investment-ready in under
+                    90 days.
+                  </p>
+                  <ul class="mt-2 space-y-1 text-[11px] text-slate-400">
+                    <li>• Smart SIPs across equity &amp; debt</li>
+                    <li>• Emergency &amp; opportunity funds</li>
+                    <li>• Behavioural coaching during volatility</li>
+                  </ul>
+                </div>
+                <div class="rounded-2xl border border-slate-800 bg-slate-950/70 p-4">
+                  <p class="text-xs font-semibold text-emerald-300">
+                    Business Owners &amp; CXOs
+                  </p>
+                  <p class="mt-2 text-xs text-slate-300">
+                    Diversify beyond your primary business and ESOPs. Turn
+                    variable income into predictable, inflation-beating wealth.
+                  </p>
+                  <ul class="mt-2 space-y-1 text-[11px] text-slate-400">
+                    <li>• Tax-aware investment structures</li>
+                    <li>• Treasury management &amp; cash optimisation</li>
+                    <li>• Succession &amp; estate planning</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <!-- Scroll-based animated checklist -->
+            <div
+              class="glass fade-up rounded-3xl border border-emerald-500/20 p-5 shadow-xl shadow-emerald-500/20"
+            >
+              <p class="text-xs font-semibold uppercase tracking-wide text-emerald-300">
+                Your first 90 days with FinTrust
+              </p>
+              <ol class="mt-4 space-y-3 text-xs text-slate-200">
+                <li class="flex items-start gap-2">
+                  <span
+                    class="mt-0.5 inline-flex h-4 w-4 items-center justify-center rounded-full bg-emerald-500/20 text-[10px] text-emerald-300"
+                    >1</span
+                  >
+                  <div>
+                    <p class="font-semibold">360° financial x-ray</p>
+                    <p class="text-slate-400">
+                      We map your income, expenses, assets and risks into a
+                      single, shareable dashboard.
+                    </p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span
+                    class="mt-0.5 inline-flex h-4 w-4 items-center justify-center rounded-full bg-emerald-500/20 text-[10px] text-emerald-300"
+                    >2</span
+                  >
+                  <div>
+                    <p class="font-semibold">Goal definition &amp; stress tests</p>
+                    <p class="text-slate-400">
+                      We translate dreams like “early retirement” or “IIT
+                      education” into rupee amounts and success probabilities.
+                    </p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span
+                    class="mt-0.5 inline-flex h-4 w-4 items-center justify-center rounded-full bg-emerald-500/20 text-[10px] text-emerald-300"
+                    >3</span
+                  >
+                  <div>
+                    <p class="font-semibold">Portfolio clean-up</p>
+                    <p class="text-slate-400">
+                      We simplify scattered policies, mutual funds and demat
+                      holdings into a single, coherent plan.
+                    </p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span
+                    class="mt-0.5 inline-flex h-4 w-4 items-center justify-center rounded-full bg-emerald-500/20 text-[10px] text-emerald-300"
+                    >4</span
+                  >
+                  <div>
+                    <p class="font-semibold">Automation &amp; review rhythm</p>
+                    <p class="text-slate-400">
+                      We set up auto-investments, rebalancing rules and review
+                      meetings so you can focus on life, not markets.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+              <a
+                href="services-retail.html"
+                class="mt-4 inline-flex text-[11px] font-semibold text-emerald-300 hover:text-emerald-200"
+                >See detailed wealth management process →</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY FINTRUST (EXTRA HOME CONTENT) -->
+      <section class="border-b border-slate-800 bg-slate-950">
+        <div class="mx-auto max-w-7xl px-4 py-14 lg:px-8">
+          <div class="flex flex-wrap items-end justify-between gap-4 fade-up">
+            <div class="space-y-2">
+              <p
+                class="inline-flex rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.25em] text-slate-400"
+              >
+                Why clients stay with us
+              </p>
+              <h2 class="text-2xl font-semibold text-slate-50 sm:text-3xl">
+                Not just higher returns&mdash;better decisions, year after year.
+              </h2>
+            </div>
+            <p class="max-w-md text-xs text-slate-400">
+              The difference between a good product and a good outcome is
+              behaviour. Our systems, dashboards and conversations are designed
+              to keep you invested through cycles, not chase fads.
+            </p>
+          </div>
+          <div class="mt-8 grid gap-4 md:grid-cols-[1.3fr,1fr] md:items-start">
+            <div class="grid gap-4 sm:grid-cols-3 fade-up">
+              <div
+                class="rounded-2xl border border-slate-800 bg-slate-950/80 p-4"
+              >
+                <p class="text-xs font-semibold text-emerald-300">
+                  Evidence-based
+                </p>
+                <p class="mt-2 text-xs text-slate-300">
+                  Portfolios built on data, not hunches. We favour consistent,
+                  diversified strategies over &ldquo;star&rdquo; ideas.
+                </p>
+                <ul class="mt-2 space-y-1 text-[11px] text-slate-400">
+                  <li>• Global and India-specific research</li>
+                  <li>• Clear rationale for every change</li>
+                </ul>
+              </div>
+              <div
+                class="rounded-2xl border border-slate-800 bg-slate-950/80 p-4"
+              >
+                <p class="text-xs font-semibold text-emerald-300">
+                  Behaviour-focused
+                </p>
+                <p class="mt-2 text-xs text-slate-300">
+                  We coach you through greed and fear moments so that your plan
+                  survives market noise.
+                </p>
+                <ul class="mt-2 space-y-1 text-[11px] text-slate-400">
+                  <li>• Calm updates during volatility</li>
+                  <li>• Rules for when to act vs sit tight</li>
+                </ul>
+              </div>
+              <div
+                class="rounded-2xl border border-slate-800 bg-slate-950/80 p-4"
+              >
+                <p class="text-xs font-semibold text-emerald-300">
+                  Integrated view
+                </p>
+                <p class="mt-2 text-xs text-slate-300">
+                  One dashboard for salary, business, ESOP, property, loans and
+                  insurance&mdash;updated automatically.
+                </p>
+                <ul class="mt-2 space-y-1 text-[11px] text-slate-400">
+                  <li>• Fewer surprises and overlaps</li>
+                  <li>• Easier decisions as life evolves</li>
+                </ul>
+              </div>
+            </div>
+            <!-- Simple fee comparison visual -->
+            <div
+              class="glass fade-up rounded-2xl border border-slate-800 p-4 text-xs text-slate-200 shadow-xl shadow-emerald-500/25"
+            >
+              <p class="text-[11px] font-semibold uppercase tracking-[0.25em] text-emerald-300">
+                Cost of advice vs no advice (illustration)
+              </p>
+              <p class="mt-2 text-[11px] text-slate-300">
+                Over time, avoiding big mistakes matters more than squeezing the
+                last 0.5% from fees.
+              </p>
+              <div class="mt-4 space-y-3">
+                <div class="flex justify-between">
+                  <span>DIY, no plan</span>
+                  <span class="font-semibold text-emerald-300">
+                    ₹1.0 Cr corpus
+                  </span>
+                </div>
+                <div class="h-1.5 w-full rounded-full bg-slate-800">
+                  <div
+                    class="h-1.5 w-[55%] rounded-full bg-gradient-to-r from-slate-500 to-slate-300"
+                  ></div>
+                </div>
+                <div class="flex justify-between mt-2">
+                  <span>With guidance & discipline</span>
+                  <span class="font-semibold text-emerald-300">
+                    ₹1.3 Cr corpus
+                  </span>
+                </div>
+                <div class="h-1.5 w-full rounded-full bg-slate-800">
+                  <div
+                    class="h-1.5 w-[75%] rounded-full bg-gradient-to-r from-emerald-400 to-brand-400"
+                  ></div>
+                </div>
+              </div>
+              <p class="mt-2 text-[10px] text-slate-500">
+                Assumes the advised investor avoids panic-selling and
+                consistently invests through cycles. Numbers are hypothetical
+                and for education, not a promise of returns.
+              </p>
+              <a
+                href="pricing.html"
+                class="mt-3 inline-flex text-[11px] font-semibold text-emerald-300 hover:text-emerald-200"
+                >See how our fee-only model works →</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- HIGHLIGHTED SERVICES -->
+      <section class="border-b border-slate-800 bg-slate-950">
+        <div class="mx-auto max-w-7xl px-4 py-14 lg:px-8">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div class="space-y-2 fade-up">
+              <p
+                class="inline-flex rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.25em] text-slate-400"
+              >
+                What we do
+              </p>
+              <h2 class="text-2xl font-semibold text-slate-50 sm:text-3xl">
+                Strategy, execution &amp; behaviour&mdash;handled end-to-end.
+              </h2>
+            </div>
+            <a
+              href="services-retail.html"
+              class="text-xs font-semibold text-emerald-300 hover:text-emerald-200"
+              >View all services →</a
+            >
+          </div>
+          <div class="mt-8 grid gap-4 md:grid-cols-3">
+            <a
+              href="services-retail.html"
+              class="group rounded-2xl border border-slate-800 bg-slate-950/70 p-4 transition-transform hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-emerald-500/20"
+            >
+              <div
+                class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-300"
+              >
+                ₹
+              </div>
+              <p class="mt-3 text-sm font-semibold text-slate-50">
+                Personal Wealth Management
+              </p>
+              <p class="mt-2 text-xs text-slate-300">
+                Hyper-personalised portfolios that balance growth, safety and
+                liquidity. Built with direct equities, debt, mutual funds and
+                alternative assets.
+              </p>
+              <p
+                class="mt-3 text-[11px] font-semibold text-emerald-300 group-hover:text-emerald-200 js-card-modal-trigger"
+                data-modal-title="Personal wealth management for individuals & families"
+                data-modal-description="See how FinTrust structures SIPs, emergency funds and long-term portfolios for working professionals, NRIs and multi-generational families."
+              >
+                For individuals &amp; families →
+              </p>
+            </a>
+            <a
+              href="services-corporate.html"
+              class="group rounded-2xl border border-slate-800 bg-slate-950/70 p-4 transition-transform hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-emerald-500/20"
+            >
+              <div
+                class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-brand-500/15 text-brand-300"
+              >
+                ☰
+              </div>
+              <p class="mt-3 text-sm font-semibold text-slate-50">
+                Corporate Treasury &amp; ESOP Advisory
+              </p>
+              <p class="mt-2 text-xs text-slate-300">
+                Design cash, investment and ESOP strategies that protect runway,
+                reward teams and impress investors without unnecessary risk.
+              </p>
+              <p
+                class="mt-3 text-[11px] font-semibold text-emerald-300 group-hover:text-emerald-200 js-card-modal-trigger"
+                data-modal-title="Corporate advisory for startups & SMEs"
+                data-modal-description="Explore how we help founders and finance leaders manage runway, ESOPs and personal wealth without adding complexity to operations."
+              >
+                For startups &amp; SMEs →
+              </p>
+            </a>
+            <a
+              href="services-digital.html"
+              class="group rounded-2xl border border-slate-800 bg-slate-950/70 p-4 transition-transform hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-emerald-500/20"
+            >
+              <div
+                class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-300"
+              >
+                ⌁
+              </div>
+              <p class="mt-3 text-sm font-semibold text-slate-50">
+                Digital Portfolio &amp; Analytics
+              </p>
+              <p class="mt-2 text-xs text-slate-300">
+                Log in anytime to track performance, risk and goal progress.
+                Receive calm, contextual alerts&mdash;not noise.
+              </p>
+              <p
+                class="mt-3 text-[11px] font-semibold text-emerald-300 group-hover:text-emerald-200 js-card-modal-trigger"
+                data-modal-title="FinTrust digital portfolio platform"
+                data-modal-description="Get a guided tour of how you can track performance, risk and goal progress in one place with calm, context-rich alerts."
+              >
+                Experience the platform →
+              </p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARKET SNAPSHOT / CHARTS TEASER -->
+      <section class="border-b border-slate-800 bg-slate-950/95">
+        <div class="mx-auto max-w-7xl px-4 py-14 lg:px-8">
+          <div class="grid gap-8 md:grid-cols-[1.2fr,1fr] md:items-center">
+            <div class="space-y-4 fade-up">
+              <p
+                class="inline-flex rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.25em] text-slate-400"
+              >
+                Market snapshot
+              </p>
+              <h2 class="text-2xl font-semibold text-slate-50 sm:text-3xl">
+                Read the markets without reacting to every headline.
+              </h2>
+              <p class="text-sm leading-relaxed text-slate-300 sm:text-base">
+                We transform raw data into simple visuals that answer questions
+                like &ldquo;Is equity expensive today?&rdquo;, &ldquo;Where is
+                inflation trending?&rdquo; and &ldquo;How diversified is my
+                portfolio really?&rdquo;. Calm, evidence-based insights&mdash;no
+                noise.
+              </p>
+              <ul class="mt-3 grid gap-3 text-xs text-slate-300 sm:grid-cols-2">
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                  Rolling return heatmaps to set realistic expectations.
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                  Drawdown charts to show worst-case scenarios upfront.
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                  Goal-wise probability bands instead of single-point forecasts.
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                  Scenario analysis for major life events and market crashes.
+                </li>
+              </ul>
+              <a
+                href="insights.html"
+                class="mt-3 inline-flex text-xs font-semibold text-emerald-300 hover:text-emerald-200"
+                >View live dashboards &amp; charts →</a
+              >
+            </div>
+            <!-- Simple donut & bar charts using pure CSS -->
+            <div
+              class="glass fade-up rounded-3xl border border-slate-800 p-5 shadow-xl shadow-emerald-500/30"
+            >
+              <p class="text-xs font-semibold text-slate-200">
+                Sample client asset allocation
+              </p>
+              <div class="mt-4 grid gap-4 md:grid-cols-[1.1fr,1fr]">
+                <div class="flex items-center justify-center">
+                  <div
+                    class="relative h-32 w-32 rounded-full bg-conic-to-br from-emerald-400 via-brand-500 via-60% via-emerald-500 via-75% to-slate-700"
+                    style="
+                      background: conic-gradient(
+                        #22c55e 0 45%,
+                        #3b82f6 45% 70%,
+                        #a855f7 70% 82%,
+                        #64748b 82% 100%
+                      );
+                    "
+                  >
+                    <div
+                      class="absolute inset-4 rounded-full bg-slate-950 flex items-center justify-center"
+                    >
+                      <span class="text-xs text-slate-300">
+                        60/40<br />growth
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="space-y-2 text-[11px] text-slate-300">
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+                      <span>Equity &amp; equity funds</span>
+                    </div>
+                    <span class="font-semibold text-slate-100">45%</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="h-2 w-2 rounded-full bg-brand-400"></span>
+                      <span>Debt &amp; bonds</span>
+                    </div>
+                    <span class="font-semibold text-slate-100">25%</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="h-2 w-2 rounded-full bg-violet-400"></span>
+                      <span>Alternatives &amp; REITs</span>
+                    </div>
+                    <span class="font-semibold text-slate-100">12%</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="h-2 w-2 rounded-full bg-slate-400"></span>
+                      <span>Cash &amp; emergency</span>
+                    </div>
+                    <span class="font-semibold text-slate-100">18%</span>
+                  </div>
+                  <p class="mt-2 text-[10px] text-slate-500">
+                    Illustration only. Actual allocations differ by client risk
+                    profile and goals.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="bg-gradient-to-r from-slate-950 via-slate-950 to-slate-900">
+        <div class="mx-auto max-w-7xl px-4 py-14 lg:px-8">
+          <div
+            class="relative overflow-hidden rounded-3xl border border-emerald-500/30 bg-gradient-to-r from-emerald-500/10 via-slate-950 to-brand-500/10 px-6 py-10 shadow-2xl shadow-emerald-500/30 md:px-10"
+          >
+            <div
+              class="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-emerald-500/20 blur-3xl"
+            ></div>
+            <div class="relative z-10 grid gap-6 md:grid-cols-[1.4fr,1fr] md:items-center">
+              <div class="space-y-3 fade-up">
+                <p class="text-xs font-semibold uppercase tracking-[0.25em] text-emerald-200">
+                  Ready when you are
+                </p>
+                <h2 class="text-xl font-semibold text-slate-50 sm:text-2xl">
+                  A 30-minute conversation can change how you feel about money
+                  for the next 30 years.
+                </h2>
+                <p class="text-sm text-slate-200">
+                  No sales pressure. No jargon. We simply understand your
+                  current picture, answer your biggest questions and outline how
+                  a partnership with FinTrust would work.
+                </p>
+                <ul class="mt-2 grid gap-2 text-xs text-slate-100 sm:grid-cols-2">
+                  <li>✓ Clarify top 3 financial priorities</li>
+                  <li>✓ Identify blind spots &amp; quick wins</li>
+                  <li>✓ Receive a personalised action roadmap</li>
+                  <li>✓ Decide if we’re the right partner for you</li>
+                </ul>
+              </div>
+              <div
+                class="fade-up rounded-2xl border border-emerald-500/40 bg-slate-950/80 p-4 text-xs text-slate-100"
+              >
+                <p class="font-semibold">Request a callback</p>
+                <p class="mt-1 text-[11px] text-slate-400">
+                  Share your details and a FinTrust advisor will reach out
+                  within 1 business day.
+                </p>
+                <form class="mt-3 space-y-3">
+                  <div>
+                    <label class="mb-1 block text-[11px] text-slate-300">
+                      Full name
+                    </label>
+                    <input
+                      type="text"
+                      class="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-xs text-slate-100 outline-none ring-emerald-500/40 focus:ring"
+                      placeholder="e.g. Aditi Sharma"
+                    />
+                  </div>
+                  <div class="grid grid-cols-2 gap-3">
+                    <div>
+                      <label class="mb-1 block text-[11px] text-slate-300">
+                        Email
+                      </label>
+                      <input
+                        type="email"
+                        class="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-xs text-slate-100 outline-none ring-emerald-500/40 focus:ring"
+                        placeholder="you@example.com"
+                      />
+                    </div>
+                    <div>
+                      <label class="mb-1 block text-[11px] text-slate-300">
+                        City
+                      </label>
+                      <input
+                        type="text"
+                        class="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-xs text-slate-100 outline-none ring-emerald-500/40 focus:ring"
+                        placeholder="e.g. Bengaluru"
+                      />
+                    </div>
+                  </div>
+                  <div>
+                    <label class="mb-1 block text-[11px] text-slate-300">
+                      Primary financial goal
+                    </label>
+                    <select
+                      class="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-1.5 text-xs text-slate-100 outline-none ring-emerald-500/40 focus:ring"
+                    >
+                      <option>Build long-term wealth</option>
+                      <option>Plan for retirement</option>
+                      <option>Children’s education</option>
+                      <option>Protect my family &amp; income</option>
+                      <option>Optimise business or ESOP liquidity</option>
+                    </select>
+                  </div>
+                  <button
+                    type="button"
+                    class="w-full rounded-full bg-gradient-to-r from-emerald-500 to-brand-500 px-4 py-2 text-xs font-semibold text-slate-950 shadow-lg shadow-emerald-500/40"
+                  >
+                    Request a discovery call
+                  </button>
+                  <p class="text-[10px] text-slate-500">
+                    By submitting, you consent to be contacted by FinTrust over
+                    phone, WhatsApp and email. We respect your privacy and do
+                    not spam.
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Reusable card info modal -->
+    <div
+      id="cardModal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm"
+    >
+      <div
+        class="glass relative mx-4 max-w-md rounded-2xl border border-slate-800 p-5 text-xs text-slate-100 shadow-2xl shadow-emerald-500/30"
+      >
+        <button
+          id="cardModalClose"
+          class="absolute right-3 top-3 inline-flex h-6 w-6 items-center justify-center rounded-full border border-slate-700 bg-slate-900/80 text-[11px] text-slate-300 hover:text-emerald-300"
+          aria-label="Close details popup"
+        >
+          ✕
+        </button>
+        <p
+          id="cardModalTitle"
+          class="pr-8 text-sm font-semibold text-slate-50"
+        >
+        </p>
+        <p
+          id="cardModalBody"
+          class="mt-2 text-[11px] leading-relaxed text-slate-300"
+        >
+        </p>
+        <a
+          id="cardModalAction"
+          href="#"
+          class="mt-4 inline-flex items-center rounded-full bg-gradient-to-r from-emerald-500 to-brand-500 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-slate-950 shadow-md shadow-emerald-500/40"
+        >
+          Open detailed page
+        </a>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-800 bg-slate-950">
+      <div class="mx-auto max-w-7xl px-4 py-8 text-xs text-slate-400 lg:px-8">
+        <div class="flex flex-wrap items-start justify-between gap-6">
+          <div class="space-y-2">
+            <a href="index.html" class="flex items-center gap-2">
+              <div
+                class="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-tr from-emerald-400 to-brand-500"
+              >
+                <span class="text-sm font-extrabold text-slate-950">F</span>
+              </div>
+              <div class="leading-tight">
+                <p class="text-sm font-semibold text-slate-100">FinTrust</p>
+                <p class="text-[11px] text-slate-500">Financial Services</p>
+              </div>
+            </a>
+            <p class="max-w-xs text-[11px] text-slate-500">
+              FinTrust is a SEBI-registered investment advisor providing
+              goal-based wealth management and financial planning services.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-8 sm:grid-cols-4">
+            <div>
+              <p class="text-[11px] font-semibold text-slate-200">Company</p>
+              <ul class="mt-2 space-y-1">
+                <li><a href="about.html" class="hover:text-emerald-300">About</a></li>
+                <li>
+                  <a href="careers.html" class="hover:text-emerald-300">Careers</a>
+                </li>
+                <li>
+                  <a href="contact.html" class="hover:text-emerald-300">Contact</a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <p class="text-[11px] font-semibold text-slate-200">Services</p>
+              <ul class="mt-2 space-y-1">
+                <li>
+                  <a href="services-retail.html" class="hover:text-emerald-300"
+                    >Wealth management</a
+                  >
+                </li>
+                <li>
+                  <a href="services-corporate.html" class="hover:text-emerald-300"
+                    >Corporate advisory</a
+                  >
+                </li>
+                <li>
+                  <a href="services-digital.html" class="hover:text-emerald-300"
+                    >Digital platform</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div>
+              <p class="text-[11px] font-semibold text-slate-200">Knowledge</p>
+              <ul class="mt-2 space-y-1">
+                <li>
+                  <a href="insights.html" class="hover:text-emerald-300"
+                    >Market insights</a
+                  >
+                </li>
+                <li>
+                  <a href="resources.html" class="hover:text-emerald-300"
+                    >Guides &amp; tools</a
+                  >
+                </li>
+                <li>
+                  <a href="pricing.html" class="hover:text-emerald-300"
+                    >Fee structure</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div>
+              <p class="text-[11px] font-semibold text-slate-200">Legal</p>
+              <ul class="mt-2 space-y-1">
+                <li>
+                  <a href="about.html#disclosures" class="hover:text-emerald-300"
+                    >Disclosures &amp; disclaimers</a
+                  >
+                </li>
+                <li>
+                  <a href="about.html#data-security" class="hover:text-emerald-300"
+                    >Privacy &amp; data security</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-slate-800 pt-4">
+          <div class="space-y-1">
+            <p class="text-[10px] text-slate-500">
+              ©
+              <span id="yearSpan"></span>
+              FinTrust Financial Services. All rights reserved.
+            </p>
+            <p class="text-[10px] text-slate-500">
+              Designed and Developed by <span class="text-slate-300">Anra Solutions Pvt. Ltd.</span>
+            </p>
+          </div>
+          <p class="text-[10px] text-slate-500">
+            Mutual fund investments are subject to market risks. Read all scheme
+            related documents carefully.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu
+      const mobileMenuButton = document.getElementById("mobileMenuButton");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const iconMenu = document.getElementById("iconMenu");
+      const iconClose = document.getElementById("iconClose");
+
+      mobileMenuButton?.addEventListener("click", () => {
+        const isOpen = !mobileMenu.classList.contains("hidden");
+        if (isOpen) {
+          mobileMenu.classList.add("hidden");
+          iconMenu.classList.remove("hidden");
+          iconClose.classList.add("hidden");
+        } else {
+          mobileMenu.classList.remove("hidden");
+          iconMenu.classList.add("hidden");
+          iconClose.classList.remove("hidden");
+        }
+      });
+
+      // Scroll-based fade-up animation
+      const handleScrollAnimations = () => {
+        const elements = document.querySelectorAll(".fade-up");
+        const triggerBottom = window.innerHeight * 0.88;
+        elements.forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < triggerBottom) {
+            el.classList.add("visible");
+          }
+        });
+      };
+      window.addEventListener("scroll", handleScrollAnimations);
+      window.addEventListener("load", handleScrollAnimations);
+
+      // Dynamic year
+      document.getElementById("yearSpan").textContent =
+        new Date().getFullYear();
+
+      // Card info modal logic (for card footers like "For individuals & families →")
+      const cardModal = document.getElementById("cardModal");
+      const cardModalTitle = document.getElementById("cardModalTitle");
+      const cardModalBody = document.getElementById("cardModalBody");
+      const cardModalAction = document.getElementById("cardModalAction");
+      const cardModalClose = document.getElementById("cardModalClose");
+
+      const openCardModal = (title, body, href) => {
+        if (!cardModal) return;
+        if (cardModalTitle) cardModalTitle.textContent = title || "";
+        if (cardModalBody) cardModalBody.textContent = body || "";
+        if (cardModalAction && href) cardModalAction.href = href;
+        cardModal.classList.remove("hidden");
+        cardModal.classList.add("flex");
+      };
+
+      const closeCardModal = () => {
+        if (!cardModal) return;
+        cardModal.classList.add("hidden");
+        cardModal.classList.remove("flex");
+      };
+
+      cardModalClose?.addEventListener("click", () => closeCardModal());
+      cardModal?.addEventListener("click", (event) => {
+        if (event.target === cardModal) closeCardModal();
+      });
+
+      document
+        .querySelectorAll(".js-card-modal-trigger")
+        .forEach((trigger) => {
+          trigger.addEventListener("click", (event) => {
+            event.preventDefault();
+            event.stopPropagation();
+            const el = event.currentTarget;
+            const title = el.getAttribute("data-modal-title") || "";
+            const body = el.getAttribute("data-modal-description") || "";
+            const parentLink = el.closest("a");
+            const href = parentLink ? parentLink.getAttribute("href") : "#";
+            openCardModal(title, body, href);
+          });
+        });
+    </script>
+  </body>
+</html>
+
+

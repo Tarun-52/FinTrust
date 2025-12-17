@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing & Fee-only Plans | FinTrust Financial Services</title>
+    <meta
+      name="description"
+      content="Transparent, fee-only pricing for wealth management, corporate advisory and financial planning by FinTrust Financial Services."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: { 500: "#2563eb" },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+      }
+      .glass {
+        background: rgba(15, 23, 42, 0.8);
+        backdrop-filter: blur(18px);
+      }
+      .fade-up {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity 0.7s ease, transform 0.7s ease;
+      }
+      .fade-up.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-slate-50">
+    <!-- Navbar -->
+    <header
+      class="fixed inset-x-0 top-0 z-50 border-b border-slate-800/60 bg-slate-950/75 backdrop-blur-xl"
+    >
+      <div
+        class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 lg:px-8"
+      >
+        <a href="index.html" class="flex items-center gap-2">
+          <div
+            class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-tr from-emerald-400 to-brand-500 shadow-lg shadow-emerald-500/30"
+          >
+            <span class="text-lg font-extrabold text-slate-950">F</span>
+          </div>
+          <div class="leading-tight">
+            <p class="text-sm font-semibold tracking-wide">FinTrust</p>
+            <p class="text-xs text-slate-400">Financial Services</p>
+          </div>
+        </a>
+        <nav
+          class="hidden items-center gap-6 text-sm font-medium text-slate-200 lg:flex"
+        >
+          <a href="index.html" class="hover:text-emerald-300">Home</a>
+          <div class="group relative">
+            <button
+              class="flex items-center gap-1 hover:text-emerald-300 transition-colors"
+            >
+              Services
+              <svg
+                class="h-4 w-4 transition-transform group-hover:-rotate-180"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M19.5 8.25l-7.5 7.5-7.5-7.5"
+                />
+              </svg>
+            </button>
+            <div
+              class="invisible absolute left-1/2 top-full z-40 mt-4 w-[540px] -translate-x-1/2 scale-95 rounded-2xl border border-slate-800 bg-slate-900/95 p-4 opacity-0 shadow-2xl shadow-emerald-500/10 ring-1 ring-slate-800/60 transition-all duration-200 group-hover:visible group-hover:scale-100 group-hover:opacity-100"
+            >
+              <div class="grid grid-cols-2 gap-3 text-sm">
+                <a
+                  href="services-retail.html"
+                  class="rounded-xl p-3 hover:bg-slate-800/80"
+                >
+                  <p class="font-semibold text-emerald-300">
+                    Retail Wealth Management
+                  </p>
+                  <p class="mt-1 text-xs text-slate-400">
+                    Portfolios for individuals & families.
+                  </p>
+                </a>
+                <a
+                  href="services-corporate.html"
+                  class="rounded-xl p-3 hover:bg-slate-800/80"
+                >
+                  <p class="font-semibold text-emerald-300">
+                    Corporate Advisory
+                  </p>
+                  <p class="mt-1 text-xs text-slate-400">
+                    Treasury & ESOP planning for businesses.
+                  </p>
+                </a>
+                <a
+                  href="services-digital.html"
+                  class="rounded-xl p-3 hover:bg-slate-800/80"
+                >
+                  <p class="font-semibold text-emerald-300">
+                    Digital Investment Platform
+                  </p>
+                  <p class="mt-1 text-xs text-slate-400">
+                    Analytics & tracking for your investments.
+                  </p>
+                </a>
+                <a
+                  href="services-insurance.html"
+                  class="rounded-xl p-3 hover:bg-slate-800/80"
+                >
+                  <p class="font-semibold text-emerald-300">
+                    Protection & Insurance
+                  </p>
+                  <p class="mt-1 text-xs text-slate-400">
+                    Holistic protection for you and your family.
+                  </p>
+                </a>
+              </div>
+            </div>
+          </div>
+          <a href="insights.html" class="hover:text-emerald-300">Market Insights</a>
+          <a href="pricing.html" class="text-emerald-400">Pricing</a>
+          <a href="resources.html" class="hover:text-emerald-300">Resources</a>
+          <a href="about.html" class="hover:text-emerald-300">About</a>
+        </nav>
+        <div class="hidden items-center gap-3 lg:flex">
+          <a
+            href="contact.html"
+            class="text-sm font-medium text-slate-200 hover:text-emerald-300"
+            >Contact</a
+          >
+          <a
+            href="login.html"
+            class="rounded-full border border-emerald-500/70 bg-emerald-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-emerald-300 shadow-sm shadow-emerald-500/40 hover:bg-emerald-500/20"
+          >
+            Client Login
+          </a>
+        </div>
+        <button
+          id="mobileMenuButton"
+          class="inline-flex items-center justify-center rounded-lg border border-slate-700/80 bg-slate-900/70 p-2 text-slate-200 lg:hidden"
+          aria-label="Open main menu"
+        >
+          <svg
+            id="iconMenu"
+            class="h-5 w-5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+          <svg
+            id="iconClose"
+            class="hidden h-5 w-5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+      </div>
+      <nav
+        id="mobileMenu"
+        class="glass border-t border-slate-800/90 px-4 pb-6 pt-2 text-sm text-slate-100 shadow-xl shadow-black/60 lg:hidden hidden"
+      >
+        <a href="index.html" class="block rounded-lg px-2 py-2 hover:bg-slate-900/70"
+          >Home</a
+        >
+        <details class="mt-1 rounded-lg px-2 py-1 hover:bg-slate-900/70">
+          <summary class="cursor-pointer py-1 text-sm font-medium">
+            Services
+          </summary>
+          <div class="mt-1 space-y-1 pl-1 text-xs text-slate-200">
+            <a
+              href="services-retail.html"
+              class="block rounded-md px-2 py-1 hover:bg-slate-900"
+              >Retail Wealth Management</a
+            >
+            <a
+              href="services-corporate.html"
+              class="block rounded-md px-2 py-1 hover:bg-slate-900"
+              >Corporate Advisory</a
+            >
+            <a
+              href="services-digital.html"
+              class="block rounded-md px-2 py-1 hover:bg-slate-900"
+              >Digital Investment Platform</a
+            >
+            <a
+              href="services-insurance.html"
+              class="block rounded-md px-2 py-1 hover:bg-slate-900"
+              >Protection & Insurance</a
+            >
+          </div>
+        </details>
+        <a
+          href="insights.html"
+          class="mt-1 block rounded-lg px-2 py-2 hover:bg-slate-900/70"
+          >Market Insights</a
+        >
+        <a
+          href="pricing.html"
+          class="mt-1 block rounded-lg px-2 py-2 bg-slate-900/80 text-emerald-300"
+          >Pricing</a
+        >
+        <a
+          href="resources.html"
+          class="mt-1 block rounded-lg px-2 py-2 hover:bg-slate-900/70"
+          >Resources</a
+        >
+        <a
+          href="about.html"
+          class="mt-1 block rounded-lg px-2 py-2 hover:bg-slate-900/70"
+          >About</a
+        >
+        <a
+          href="contact.html"
+          class="mt-3 inline-flex w-full items-center justify-center rounded-full border border-emerald-500/70 bg-emerald-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-emerald-300 shadow-sm shadow-emerald-500/40 hover:bg-emerald-500/20"
+        >
+          Contact &amp; Appointment
+        </a>
+      </nav>
+    </header>
+
+    <main class="pt-24">
+      <!-- Hero / philosophy -->
+      <section class="border-b border-slate-800 bg-slate-950">
+        <div
+          class="mx-auto max-w-7xl px-4 py-14 lg:flex lg:items-center lg:justify-between lg:px-8"
+        >
+          <div class="max-w-xl space-y-4 fade-up">
+            <p
+              class="inline-flex rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.25em] text-slate-400"
+            >
+              Pricing & engagement
+            </p>
+            <h1 class="text-3xl font-semibold text-slate-50 sm:text-4xl">
+              Simple, transparent and aligned with your success.
+            </h1>
+            <p class="text-sm leading-relaxed text-slate-300 sm:text-base">
+              FinTrust operates on a fee-only model as a SEBI-registered
+              investment advisor. We are paid by you&mdash;not by product
+              manufacturers&mdash;so every recommendation is made purely in your
+              interest.
+            </p>
+            <ul class="mt-3 space-y-2 text-sm text-slate-200">
+              <li>• No hidden commissions or distribution payouts</li>
+              <li>• Clear scope of work for every engagement</li>
+              <li>• Annual review of fees as your situation evolves</li>
+            </ul>
+          </div>
+          <!-- Fee breakdown card -->
+          <div
+            class="mt-10 max-w-md rounded-3xl border border-slate-800 bg-slate-950/80 p-5 shadow-xl shadow-emerald-500/30 lg:mt-0 fade-up"
+          >
+            <p class="text-xs font-semibold text-slate-200">
+              Typical fee ranges (illustrative)
+            </p>
+            <div class="mt-4 space-y-3 text-[11px] text-slate-300">
+              <div class="flex justify-between">
+                <span>Comprehensive wealth management</span>
+                <span class="font-semibold text-emerald-300">
+                  0.6–1.0% p.a.*
+                </span>
+              </div>
+              <div class="h-1.5 w-full rounded-full bg-slate-800">
+                <div
+                  class="h-1.5 w-[70%] rounded-full bg-gradient-to-r from-emerald-400 to-brand-400"
+                ></div>
+              </div>
+              <div class="flex justify-between mt-3">
+                <span>Flat-fee planning (no AUM)</span>
+                <span class="font-semibold text-emerald-300">
+                  ₹25K–₹75K / year
+                </span>
+              </div>
+              <div class="h-1.5 w-full rounded-full bg-slate-800">
+                <div
+                  class="h-1.5 w-[45%] rounded-full bg-gradient-to-r from-amber-400 to-pink-400"
+                ></div>
+              </div>
+              <p class="mt-3 text-[10px] text-slate-500">
+                *Exact fee depends on portfolio size, complexity, entities
+                involved and services chosen. All figures are indicative only.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Individual plan cards -->
+      <section class="border-b border-slate-800 bg-slate-950/90">
+        <div class="mx-auto max-w-7xl px-4 py-14 lg:px-8">
+          <div class="space-y-4 fade-up">
+            <h2 class="text-2xl font-semibold text-slate-50 sm:text-3xl">
+              Choose the engagement that fits your stage.
+            </h2>
+            <p class="max-w-2xl text-sm leading-relaxed text-slate-300">
+              All plans include a dedicated advisor, access to our research,
+              digital dashboard and periodic reviews. The difference is depth of
+              involvement and complexity handled.
+            </p>
+          </div>
+          <div class="mt-8 grid gap-4 md:grid-cols-3 text-xs text-slate-200">
+            <div
+              class="fade-up rounded-2xl border border-slate-800 bg-slate-950/80 p-4"
+            >
+              <p class="text-xs font-semibold text-emerald-300">
+                Starter Planning
+              </p>
+              <p class="mt-1 text-[11px] text-slate-400">
+                For early-career professionals and new investors.
+              </p>
+              <p class="mt-3 text-sm font-semibold text-slate-50">
+                ₹25,000–₹40,000 / year
+              </p>
+              <ul class="mt-3 space-y-1 text-[11px] text-slate-400">
+                <li>• 2–3 structured calls per year</li>
+                <li>• Basic financial plan & emergency fund design</li>
+                <li>• Recommended SIP & insurance setup</li>
+              </ul>
+            </div>
+            <div
+              class="fade-up rounded-2xl border border-emerald-500/50 bg-slate-950/90 p-4 shadow-lg shadow-emerald-500/20"
+            >
+              <p class="text-[10px] font-semibold uppercase tracking-[0.25em] text-emerald-300">
+                Most popular
+              </p>
+              <p class="mt-1 text-xs font-semibold text-emerald-300">
+                Comprehensive Wealth
+              </p>
+              <p class="mt-1 text-[11px] text-slate-400">
+                For families with multiple goals and growing portfolios.
+              </p>
+              <p class="mt-3 text-sm font-semibold text-slate-50">
+                0.6–0.9% p.a. of assets advised
+              </p>
+              <ul class="mt-3 space-y-1 text-[11px] text-slate-400">
+                <li>• Quarterly reviews and on-demand check-ins</li>
+                <li>• Goal-based portfolios & tax optimisation</li>
+                <li>• Support for ESOPs, RSUs and bonuses</li>
+              </ul>
+            </div>
+            <div
+              class="fade-up rounded-2xl border border-slate-800 bg-slate-950/80 p-4"
+            >
+              <p class="text-xs font-semibold text-emerald-300">
+                Strategic & Corporate
+              </p>
+              <p class="mt-1 text-[11px] text-slate-400">
+                For founders, promoters and business families.
+              </p>
+              <p class="mt-3 text-sm font-semibold text-slate-50">
+                Custom, based on scope
+              </p>
+              <ul class="mt-3 space-y-1 text-[11px] text-slate-400">
+                <li>• Company treasury and promoter wealth</li>
+                <li>• ESOP & key-talent advisory</li>
+                <li>• Estate, trust and multi-entity planning</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sample stock / fund pricing illustration (purely educational) -->
+      <section class="border-b border-slate-800 bg-slate-950">
+        <div class="mx-auto max-w-7xl px-4 py-14 lg:px-8">
+          <div class="space-y-4 fade-up">
+            <h2 class="text-2xl font-semibold text-slate-50 sm:text-3xl">
+              How fees sit on top of real-world stock & fund prices.
+            </h2>
+            <p class="max-w-2xl text-sm leading-relaxed text-slate-300">
+              The table below uses hypothetical snapshots of well-known stocks
+              and an equity fund to show how product prices and advisory fees
+              interact. These are <span class="font-semibold">illustrative
+              numbers only</span> to help you understand the math&mdash;they are
+              <span class="font-semibold">not live quotes or recommendations</span>.
+            </p>
+          </div>
+          <div
+            class="mt-6 overflow-x-auto rounded-2xl border border-slate-800 bg-slate-950/80 text-[11px] text-slate-200"
+          >
+            <table class="min-w-full border-collapse">
+              <thead class="bg-slate-900/80">
+                <tr>
+                  <th class="px-4 py-3 text-left font-semibold text-slate-300">
+                    Instrument
+                  </th>
+                  <th class="px-4 py-3 text-left font-semibold text-slate-300">
+                    Hypothetical price*
+                  </th>
+                  <th class="px-4 py-3 text-left font-semibold text-slate-300">
+                    52-week range
+                  </th>
+                  <th class="px-4 py-3 text-left font-semibold text-slate-300">
+                    1Y change
+                  </th>
+                  <th class="px-4 py-3 text-left font-semibold text-slate-300">
+                    Our role
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-t border-slate-800">
+                  <td class="px-4 py-2">
+                    Large-cap stock A
+                    <p class="text-[10px] text-slate-500">
+                      (e.g. a major IT / banking company)
+                    </p>
+                  </td>
+                  <td class="px-4 py-2">₹3,250</td>
+                  <td class="px-4 py-2">₹2,650 – ₹3,600</td>
+                  <td class="px-4 py-2 text-emerald-300">+14%</td>
+                  <td class="px-4 py-2">
+                    Decide position size, holding period and risk limits based on
+                    your goals.
+                  </td>
+                </tr>
+                <tr class="border-t border-slate-800">
+                  <td class="px-4 py-2">
+                    Large-cap stock B
+                    <p class="text-[10px] text-slate-500">
+                      (e.g. diversified conglomerate)
+                    </p>
+                  </td>
+                  <td class="px-4 py-2">₹2,180</td>
+                  <td class="px-4 py-2">₹1,720 – ₹2,450</td>
+                  <td class="px-4 py-2 text-emerald-300">+9%</td>
+                  <td class="px-4 py-2">
+                    Evaluate fit in your sector and factor allocation, avoid
+                    concentration.
+                  </td>
+                </tr>
+                <tr class="border-t border-slate-800">
+                  <td class="px-4 py-2">
+                    Flexi-cap equity fund
+                    <p class="text-[10px] text-slate-500">
+                      (regular direct plan TER illustration)
+                    </p>
+                  </td>
+                  <td class="px-4 py-2">NAV ₹48.20</td>
+                  <td class="px-4 py-2">₹39.10 – ₹49.80</td>
+                  <td class="px-4 py-2 text-emerald-300">+13%</td>
+                  <td class="px-4 py-2">
+                    Select suitable schemes, review performance and keep total
+                    costs (TER + advisory) reasonable.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-3 text-[10px] text-slate-500 fade-up">
+            *Prices and returns above are for explanation only and do not
+            represent current or past performance of any actual listed security
+            or mutual fund. FinTrust does not guarantee returns; we focus on
+            suitability, risk and cost.
+          </p>
+        </div>
+      </section>
+
+      <!-- Comparison / what’s included -->
+      <section class="bg-slate-950">
+        <div class="mx-auto max-w-7xl px-4 py-14 lg:px-8">
+          <div class="space-y-4 fade-up">
+            <h2 class="text-2xl font-semibold text-slate-50 sm:text-3xl">
+              What every FinTrust client receives.
+            </h2>
+            <p class="max-w-2xl text-sm leading-relaxed text-slate-300">
+              Regardless of plan, you get unbiased advice, a structured process
+              and access to our tools. The difference is simply depth and
+              complexity.
+            </p>
+          </div>
+          <div
+            class="mt-6 overflow-x-auto rounded-2xl border border-slate-800 bg-slate-950/80 text-[11px] text-slate-200"
+          >
+            <table class="min-w-full border-collapse">
+              <thead class="bg-slate-900/80">
+                <tr>
+                  <th class="px-4 py-3 text-left font-semibold text-slate-300">
+                    Feature
+                  </th>
+                  <th class="px-4 py-3 text-left font-semibold text-slate-300">
+                    Starter
+                  </th>
+                  <th class="px-4 py-3 text-left font-semibold text-slate-300">
+                    Comprehensive
+                  </th>
+                  <th class="px-4 py-3 text-left font-semibold text-slate-300">
+                    Strategic & Corporate
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-t border-slate-800">
+                  <td class="px-4 py-2">Dedicated advisor</td>
+                  <td class="px-4 py-2">✓</td>
+                  <td class="px-4 py-2">✓</td>
+                  <td class="px-4 py-2">✓ (senior team)</td>
+                </tr>
+                <tr class="border-t border-slate-800">
+                  <td class="px-4 py-2">Digital dashboard access</td>
+                  <td class="px-4 py-2">✓</td>
+                  <td class="px-4 py-2">✓</td>
+                  <td class="px-4 py-2">✓</td>
+                </tr>
+                <tr class="border-t border-slate-800">
+                  <td class="px-4 py-2">Goal-based planning</td>
+                  <td class="px-4 py-2">1–3 goals</td>
+                  <td class="px-4 py-2">Unlimited</td>
+                  <td class="px-4 py-2">Unlimited</td>
+                </tr>
+                <tr class="border-t border-slate-800">
+                  <td class="px-4 py-2">Tax optimisation support</td>
+                  <td class="px-4 py-2">Basic</td>
+                  <td class="px-4 py-2">Advanced</td>
+                  <td class="px-4 py-2">Advanced + structures</td>
+                </tr>
+                <tr class="border-t border-slate-800">
+                  <td class="px-4 py-2">Company treasury advisory</td>
+                  <td class="px-4 py-2">–</td>
+                  <td class="px-4 py-2">Add-on</td>
+                  <td class="px-4 py-2">Included</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Card info modal for this page -->
+    <div
+      id="cardModal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm"
+    >
+      <div
+        class="glass relative mx-4 max-w-md rounded-2xl border border-slate-800 p-5 text-xs text-slate-100 shadow-2xl shadow-emerald-500/30"
+      >
+        <button
+          id="cardModalClose"
+          class="absolute right-3 top-3 inline-flex h-6 w-6 items-center justify-center rounded-full border border-slate-700 bg-slate-900/80 text-[11px] text-slate-300 hover:text-emerald-300"
+          aria-label="Close details popup"
+        >
+          ✕
+        </button>
+        <p
+          id="cardModalTitle"
+          class="pr-8 text-sm font-semibold text-slate-50"
+        ></p>
+        <p
+          id="cardModalBody"
+          class="mt-2 text-[11px] leading-relaxed text-slate-300"
+        ></p>
+        <a
+          id="cardModalAction"
+          href="#"
+          class="mt-4 inline-flex items-center rounded-full bg-gradient-to-r from-emerald-500 to-brand-500 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-slate-950 shadow-md shadow-emerald-500/40"
+        >
+          Open detailed page
+        </a>
+      </div>
+    </div>
+
+    <footer class="border-t border-slate-800 bg-slate-950">
+      <div class="mx-auto max-w-7xl px-4 py-6 text-[11px] text-slate-500 lg:px-8">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div class="space-y-1">
+            <p>
+              © <span id="yearSpan"></span> FinTrust Financial Services • Pricing.
+            </p>
+            <p class="text-[10px] text-slate-500">
+              Designed and Developed by <span class="text-slate-300">Anra Solutions Pvt. Ltd.</span>
+            </p>
+          </div>
+          <a
+            href="contact.html"
+            class="text-emerald-300 font-semibold hover:text-emerald-200 js-card-modal-trigger"
+            data-modal-title="Request a personalised fee quote"
+            data-modal-description="Tell us about your current portfolio size, number of family members or entities and whether you need individual or corporate advisory so we can share an exact quote."
+            >Request a personalised quote →</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const mobileMenuButton = document.getElementById("mobileMenuButton");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const iconMenu = document.getElementById("iconMenu");
+      const iconClose = document.getElementById("iconClose");
+
+      mobileMenuButton?.addEventListener("click", () => {
+        const isOpen = !mobileMenu.classList.contains("hidden");
+        if (isOpen) {
+          mobileMenu.classList.add("hidden");
+          iconMenu.classList.remove("hidden");
+          iconClose.classList.add("hidden");
+        } else {
+          mobileMenu.classList.remove("hidden");
+          iconMenu.classList.add("hidden");
+          iconClose.classList.remove("hidden");
+        }
+      });
+
+      const handleScrollAnimations = () => {
+        const elements = document.querySelectorAll(".fade-up");
+        const triggerBottom = window.innerHeight * 0.88;
+        elements.forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < triggerBottom) el.classList.add("visible");
+        });
+      };
+      window.addEventListener("scroll", handleScrollAnimations);
+      window.addEventListener("load", handleScrollAnimations);
+
+      document.getElementById("yearSpan").textContent =
+        new Date().getFullYear();
+
+      // Card modal logic
+      const cardModal = document.getElementById("cardModal");
+      const cardModalTitle = document.getElementById("cardModalTitle");
+      const cardModalBody = document.getElementById("cardModalBody");
+      const cardModalAction = document.getElementById("cardModalAction");
+      const cardModalClose = document.getElementById("cardModalClose");
+
+      const openCardModal = (title, body, href) => {
+        if (!cardModal) return;
+        if (cardModalTitle) cardModalTitle.textContent = title || "";
+        if (cardModalBody) cardModalBody.textContent = body || "";
+        if (cardModalAction && href) cardModalAction.href = href;
+        cardModal.classList.remove("hidden");
+        cardModal.classList.add("flex");
+      };
+
+      const closeCardModal = () => {
+        if (!cardModal) return;
+        cardModal.classList.add("hidden");
+        cardModal.classList.remove("flex");
+      };
+
+      cardModalClose?.addEventListener("click", () => closeCardModal());
+      cardModal?.addEventListener("click", (event) => {
+        if (event.target === cardModal) closeCardModal();
+      });
+
+      document
+        .querySelectorAll(".js-card-modal-trigger")
+        .forEach((trigger) => {
+          trigger.addEventListener("click", (event) => {
+            event.preventDefault();
+            event.stopPropagation();
+            const el = event.currentTarget;
+            const title = el.getAttribute("data-modal-title") || "";
+            const body = el.getAttribute("data-modal-description") || "";
+            const parentLink = el.closest("a");
+            const href = parentLink ? parentLink.getAttribute("href") : "#";
+            openCardModal(title, body, href);
+          });
+        });
+    </script>
+  </body>
+</html>
+
+
